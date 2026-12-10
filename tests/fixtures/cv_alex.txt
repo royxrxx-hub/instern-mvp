@@ -1,0 +1,9 @@
+Alex Chan
+BEng in Computer Science, HKUST
+Expected graduation 2028
+
+Skills: Python, SQL, React, AWS
+Languages: English, Cantonese
+
+Experience
+Software intern, a fintech startup, Summer 2026: built internal dashboards in React and Python.

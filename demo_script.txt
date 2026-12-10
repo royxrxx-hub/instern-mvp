@@ -1,0 +1,15 @@
+# A full student journey. Run: uv run python -m instern.simulate --fake-llm --seed --db demo.db --script demo_script.txt
+/time 2026-11-24T10:00+08:00
+Hi instern
+software engineering or data internships
+/cv tests/fixtures/cv_alex.txt
+/tap Looks right
+/tap Yes
+save 1
+saved
+not 2
+/tap Not this company
+more
+/time 2026-11-26T09:00+08:00
+/tick
+/tap Applied

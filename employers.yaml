@@ -1,0 +1,207 @@
+# Employers instern searches. Each feed below was checked on 24 Nov 2026 and listed Hong Kong roles.
+#
+# type: greenhouse (board), lever (company), workday (host, tenant, site), or page (url)
+# one_liner / staff / brand_tier are written by hand and override Claude's drafts.
+#   brand_tier: 1.0 top-tier, 0.7 well known, 0.4 smaller (placeholders: set your own)
+#   staff: total headcount from the latest annual report (left blank until someone checks)
+#
+# Phase 0.1 goal: about 30 employers. 28 so far.
+
+employers:
+  - name: Citi
+    type: workday
+    host: citi.wd5.myworkdayjobs.com
+    tenant: citi
+    site: "2"
+    one_liner: global bank
+    brand_tier: 1.0
+
+  - name: Morgan Stanley
+    type: workday
+    host: ms.wd5.myworkdayjobs.com
+    tenant: ms
+    site: External
+    one_liner: investment bank and wealth manager
+    brand_tier: 1.0
+
+  - name: Manulife
+    type: workday
+    host: manulife.wd3.myworkdayjobs.com
+    tenant: manulife
+    site: MFCJH_Jobs
+    one_liner: insurance and wealth management
+    brand_tier: 0.7
+
+  - name: MongoDB
+    type: greenhouse
+    board: mongodb
+    one_liner: database software company
+    brand_tier: 0.7
+
+  - name: OKX
+    type: greenhouse
+    board: okx
+    one_liner: crypto exchange
+    brand_tier: 0.7
+
+  - name: Binance
+    type: greenhouse
+    board: binance
+    one_liner: crypto exchange
+    brand_tier: 0.7
+
+  - name: Crypto.com
+    type: lever
+    company: crypto
+    one_liner: crypto exchange and payments app
+    brand_tier: 0.7
+
+  - name: Animoca Brands
+    type: lever
+    company: animocabrands
+    one_liner: web3 games and investment
+    brand_tier: 0.4
+
+  # --- Added 25 Nov 2026: each feed checked live and listing Hong Kong roles ---
+
+  # Quant trading and hedge funds (software, quant and data internships)
+  - name: Jane Street
+    type: greenhouse
+    board: janestreet
+    one_liner: quant trading firm
+    brand_tier: 1.0
+
+  - name: IMC Trading
+    type: greenhouse
+    board: imc
+    one_liner: trading firm and market maker
+    brand_tier: 1.0
+
+  - name: Jump Trading
+    type: greenhouse
+    board: jumptrading
+    one_liner: quant trading firm
+    brand_tier: 1.0
+
+  - name: Tower Research Capital
+    type: greenhouse
+    board: towerresearchcapital
+    one_liner: quant trading firm
+    brand_tier: 1.0
+
+  - name: Flow Traders
+    type: greenhouse
+    board: flowtraders
+    one_liner: trading firm and ETF market maker
+    brand_tier: 0.7
+
+  - name: Point72
+    type: greenhouse
+    board: point72
+    one_liner: hedge fund
+    brand_tier: 1.0
+
+  - name: Marshall Wace
+    type: greenhouse
+    board: mw-tech-grad
+    one_liner: hedge fund
+    brand_tier: 0.7
+
+  # Tech
+  - name: NVIDIA
+    type: workday
+    host: nvidia.wd5.myworkdayjobs.com
+    tenant: nvidia
+    site: NVIDIAExternalCareerSite
+    one_liner: AI chips and computing
+    brand_tier: 1.0
+
+  - name: Lalamove
+    type: lever
+    company: lalamove
+    one_liner: delivery app, founded in Hong Kong
+    brand_tier: 0.7
+
+  - name: Bybit
+    type: greenhouse
+    board: bybit
+    one_liner: crypto exchange
+    brand_tier: 0.4
+
+  # Banks, insurers and asset managers
+  - name: BlackRock
+    type: workday
+    host: blackrock.wd1.myworkdayjobs.com
+    tenant: blackrock
+    site: BlackRock_Professional
+    one_liner: asset manager
+    brand_tier: 1.0
+
+  - name: State Street
+    type: workday
+    host: statestreet.wd1.myworkdayjobs.com
+    tenant: statestreet
+    site: Global
+    one_liner: custody bank and asset manager
+    brand_tier: 0.7
+
+  - name: Sun Life
+    type: workday
+    host: sunlife.wd3.myworkdayjobs.com
+    tenant: sunlife
+    site: Experienced-Jobs
+    one_liner: insurance and asset management
+    brand_tier: 0.7
+
+  - name: Mastercard
+    type: workday
+    host: mastercard.wd1.myworkdayjobs.com
+    tenant: mastercard
+    site: CorporateCareers
+    one_liner: payments network
+    brand_tier: 1.0
+
+  - name: LSEG
+    type: workday
+    host: lseg.wd3.myworkdayjobs.com
+    tenant: lseg
+    site: Careers
+    one_liner: stock exchange and market data
+    brand_tier: 0.7
+
+  # Plain career pages: Claude reads the page and splits it into roles
+  - name: HSBC and Hang Seng
+    type: page
+    url: https://apply.careers.hsbc.com/emergingtalent/search/?q=hong+kong
+    brand_tier: 1.0
+
+  - name: Barclays
+    type: page
+    url: https://search.jobs.barclays/business/custom_fields.ajdlocation/hong%2520kong/13015/5
+    brand_tier: 1.0
+
+  # Found no roles on 25 Nov: this page lists categories, not jobs. Swap in a better listing URL.
+  - name: HKT
+    type: page
+    url: https://job.pccw.com/hkt/search/?q=intern
+    brand_tier: 0.7
+
+  # Engineering consultancies (HKIE Scheme A graduate routes)
+  - name: WSP
+    type: page
+    url: https://www.wsp.com/en-my/careers/graduates/hong-kong
+    brand_tier: 0.7
+
+  - name: AtkinsRéalis
+    type: page
+    url: https://careers.atkinsrealis.com/graduates-asia
+    brand_tier: 0.7
+
+  # Government vacancies: the Civil Service Bureau list lives in a web app
+  # (https://csboa.csb.gov.hk/Redirect_JVE_en.html). Point a `page` entry at a listing URL
+  # that returns plain HTML once you find one, for example:
+  # - name: Hong Kong Government
+  #   type: page
+  #   url: https://example.gov.hk/vacancies-listing
+  #   one_liner: Hong Kong civil service
+  #   brand_tier: 1.0

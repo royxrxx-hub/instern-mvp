@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.db-journal
+*.sqlite*
+instern.db
+cv_uploads/
+uploads/
+media/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs / tunnels
+*.log
+logs/
+cloudflared*
+.cloudflared/
+*.pem
+
+# Misc
+.backup-*/
+.DS_Store
